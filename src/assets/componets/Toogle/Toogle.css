@@ -1,0 +1,73 @@
+.container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  background:black;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+  color:white;
+}
+
+.password-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+}
+
+.password-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  padding: 6px;
+}
+
+.icon {
+  margin-left: 8px;
+  color: #555;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.icon:hover {
+  color: #111;
+}
+
+.visibility-label {
+  display: block;
+  font-size: 0.9rem;
+  color:whitesmoke;
+  margin-top: 5px;
+}
+
+
+@media (max-width: 500px) {
+  .container {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 1.2rem;
+  }
+
+  .password-input {
+    font-size: 0.95rem;
+  }
+
+  .visibility-label {
+    font-size: 0.85rem;
+  }
+}
